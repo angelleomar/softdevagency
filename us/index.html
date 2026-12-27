@@ -432,6 +432,11 @@
 </section>
 <!-- End of Highlights -->
  <!-- Download the App -->
+<section id="proceso" class="proceso"><div class="container text-center"><h2>How we work</h2><ol><li><h3>Listen</h3><p>We talk about your business and what you need.</p></li><li><h3>Quote</h3><p>You get a proposal with scope, price and timeline.</p></li><li><h3>Design</h3><p>You see it before we build it.</p></li><li><h3>Build</h3><p>We review progress with you.</p></li><li><h3>Deliver</h3><p>We publish it and show you how to use it.</p></li></ol><a class="btn-get-started" href="#cotizador">Start my quote</a></div></section>
+<section id="cotizador" class="cotizador"><div class="container text-center">
+<h2>Build your quote</h2><p>Pick what you need and send it on WhatsApp.</p>
+<form id="cot"><div class="opciones"><label><input type="checkbox" value="Website"><span>Website</span></label><label><input type="checkbox" value="Mobile app"><span>Mobile app</span></label><label><input type="checkbox" value="Custom software"><span>Custom software</span></label><label><input type="checkbox" value="Online store"><span>Online store</span></label><label><input type="checkbox" value="Digital marketing"><span>Digital marketing</span></label><label><input type="checkbox" value="Cybersecurity"><span>Cybersecurity</span></label><label><input type="checkbox" value="Tech support"><span>Tech support</span></label></div><input id="cot-nombre" class="form-control" placeholder="Your name" aria-label="Your name" required><button class="btn btn-success btn-lg" type="submit">Send on WhatsApp</button><p id="cot-aviso" role="alert"></p></form></div></section>
+<script>document.getElementById('cot').addEventListener('submit',function(e){e.preventDefault();var s=[].map.call(this.querySelectorAll(':checked'),function(c){return c.value}),a=document.getElementById('cot-aviso');a.textContent=s.length?'':'Pick at least one service.';if(s.length)window.open('https://wa.me/529622113136?text='+encodeURIComponent('Hi, I am '+document.getElementById('cot-nombre').value+'. I want a quote for: '+s.join(', ')),'_blank')})</script>
 <section id="download-app">
     <div class="container">
         <div class="section-header" data-aos="fade-up" data-aos-delay="100">
@@ -699,7 +704,7 @@
     </div>
 </section>
 <!-- End of Testimonials Section --><!-- Virtual Reality Development -->
- <section id="vr-development"> <div class="container"> <div class="section-header" data-aos="fade-up" data-aos-delay="100"> <h2>Take Your Business to Virtual Reality!</h2> <p>We design immersive experiences for businesses, education, and entertainment using VR and augmented reality technologies.</p> </div> <div class="row align-items-center"> <!-- Representative Image --> <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="200"> <img loading="lazy" decoding="async" src="/assets/images/us/virtual-reality.webp" alt="Innovation in Virtual Reality - Technology of the Future" class="img-fluid" title="Innovation in Virtual Reality - Technology of the Future" /> </div> <!-- Call-to-Action Button --> <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="250"> <a href="https://wa.me/529622113136?text=I%20would%20like%20to%20get%20a%20quote%20for%20virtual%20reality%20development" class="btn-get-started hide-on-mobile" target="_blank" rel="noopener noreferrer"> Develop Your VR Project </a> </div> <!-- Description with Technologies --> <div class="col-md-12 text-center" data-aos="fade-up" data-aos-delay="300"> <p> We create simulations and immersive environments using technologies like Unity, Unreal Engine, and WebXR, compatible with devices such as Oculus, HTC Vive, and more. We implement 3D modeling in Blender and Maya, along with programming in C#, Blueprints, and JavaScript for interactive experiences. Take your ideas to the next level with VR. </p> </div> </div> </div> </section> <!-- Start of Counter Section --> <div id="stats-counter" class="call-to-action stats-counter section"> <div class="container" data-aos="fade-up"> <div class="row gy-4 align-items-center"> <div class="col-lg-4"> <div class="stats-item d-flex flex-column align-items-center"> <div class="icon circle"><img loading="lazy" decoding="async" src="/assets/images/icons/happy-clients.svg" alt="icon"></div> <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span> <p><span>Satisfied Clients</span> We achieve great results</p> </div> <!-- End of Stats Item --> </div> <div class="col-lg-4"> <div class="stats-item d-flex flex-column align-items-center"> <div class="icon circle"><img loading="lazy" decoding="async" src="/assets/images/icons/complete-projects.svg" alt="icon"></div> <span data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="1" class="purecounter"></span> <p><span>Completed Projects</span> Successfully delivered projects</p> </div> <!-- End of Stats Item --> </div> <div class="col-lg-4"> <div class="stats-item d-flex flex-column align-items-center"> <div class="icon circle"><img loading="lazy" decoding="async" src="/assets/images/icons/hours-support.svg" alt="icon"></div> <span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1" class="purecounter"></span> <p><span>Support Hours</span> Assistance provided to our clients</p> </div> <!-- End of Stats Item --> </div> </div> </div> </div> <!-- End of Counter Section --> <!-- Clients Section --><div id="clients" class="clients section"> <div class="container" data-aos="zoom-out"> <!-- Section Title --> <h2 class="section-title">Skills We Handle</h2>
+ <section id="vr-development"> <div class="container"> <div class="section-header" data-aos="fade-up" data-aos-delay="100"> <h2>Take Your Business to Virtual Reality!</h2> <p>We design immersive experiences for businesses, education, and entertainment using VR and augmented reality technologies.</p> </div> <div class="row align-items-center"> <!-- Representative Image --> <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="200"> <img loading="lazy" decoding="async" src="/assets/images/us/virtual-reality.webp" alt="Innovation in Virtual Reality - Technology of the Future" class="img-fluid" title="Innovation in Virtual Reality - Technology of the Future" /> </div> <!-- Call-to-Action Button --> <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="250"> <a href="https://wa.me/529622113136?text=I%20would%20like%20to%20get%20a%20quote%20for%20virtual%20reality%20development" class="btn-get-started" target="_blank" rel="noopener noreferrer"> Develop Your VR Project </a> </div> <!-- Description with Technologies --> <div class="col-md-12 text-center" data-aos="fade-up" data-aos-delay="300"> <p> We create simulations and immersive environments using technologies like Unity, Unreal Engine, and WebXR, compatible with devices such as Oculus, HTC Vive, and more. We implement 3D modeling in Blender and Maya, along with programming in C#, Blueprints, and JavaScript for interactive experiences. Take your ideas to the next level with VR. </p> </div> </div> </div> </section> <!-- Start of Counter Section --> <div id="stats-counter" class="call-to-action stats-counter section"> <div class="container" data-aos="fade-up"> <div class="row gy-4 align-items-center"> <div class="col-lg-4"> <div class="stats-item d-flex flex-column align-items-center"> <div class="icon circle"><img loading="lazy" decoding="async" src="/assets/images/icons/happy-clients.svg" alt="icon"></div> <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span> <p><span>Satisfied Clients</span> We achieve great results</p> </div> <!-- End of Stats Item --> </div> <div class="col-lg-4"> <div class="stats-item d-flex flex-column align-items-center"> <div class="icon circle"><img loading="lazy" decoding="async" src="/assets/images/icons/complete-projects.svg" alt="icon"></div> <span data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="1" class="purecounter"></span> <p><span>Completed Projects</span> Successfully delivered projects</p> </div> <!-- End of Stats Item --> </div> <div class="col-lg-4"> <div class="stats-item d-flex flex-column align-items-center"> <div class="icon circle"><img loading="lazy" decoding="async" src="/assets/images/icons/hours-support.svg" alt="icon"></div> <span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1" class="purecounter"></span> <p><span>Support Hours</span> Assistance provided to our clients</p> </div> <!-- End of Stats Item --> </div> </div> </div> </div> <!-- End of Counter Section --> <!-- Clients Section --><div id="clients" class="clients section"> <div class="container" data-aos="zoom-out"> <!-- Section Title --> <h2 class="section-title">Skills We Handle</h2>
     <div class="clients-slider swiper">
         <div class="swiper-wrapper align-items-center">
             <!-- Slider elements will go here -->
@@ -1012,7 +1017,7 @@
                 <h3>Let's Talk About Your Project</h3>
                 <p>We take pride in our ability to innovate and deliver high-quality digital solutions. Use the form below to discuss your needs with our team, and we’ll get back to you as soon as possible.</p>
                 <a href="https://wa.me/529622113136?text=I%20would%20like%20to%20discuss%20my%20project:" 
-                class="btn-get-started hide-on-mobile" 
+                class="btn-get-started" 
                 target="_blank" 
                 rel="noopener noreferrer">
                 Contact Us
@@ -1167,7 +1172,7 @@
                             <h3>Contact</h3>
                         </div>
                         <div class="footer-text">
-                            <p><i class="bi bi-geo-alt-fill mr-15"></i>Monterrey, Nuevo León. / Tapachula, Chiapas, México / Guadalajara, Jalisco. / Ciudad de Mexico, CDMX. / Tijuana, Baja california.</p>
+                            <p><i class="bi bi-geo-alt-fill mr-15"></i>Monterrey, Nuevo León. / Tapachula, Chiapas, México / Guadalajara, Jalisco. </p>
                             <p><i class="bi bi-telephone-inbound-fill mr-15"></i> +52 9622113136</p>
                             <p><i class="bi bi-envelope-fill mr-15"></i> softdevagency@gmail.com</p>
                             <p><i class="bi bi-envelope-fill mr-15"></i> snokert17@hotmail.com</p>
@@ -1181,12 +1186,7 @@
                             <p>Don't miss our updates, subscribe to our newsletter.</p>
                         </div>
                         <div class="subscribe-form">
-                            <form action="#">
-                                <input type="text" placeholder="Email Address">
-                                <button aria-label="Suscribirse al boletín">
-                                    <i class="bi bi-telegram"></i>
-                                </button>                                                            
-                            </form>
+                            <a class="btn btn-success" href="https://wa.me/529622113136" target="_blank" rel="noopener">Get news on WhatsApp</a>
                         </div>
                     </div>
                 </div>
@@ -1207,7 +1207,7 @@
     <i class="bi bi-arrow-up-short"></i>
   </a>
 
-    <div id="preloader"></div>
+    
 
    <!-- Archivos JS del proveedor -->
     <script src="/assets/javascripts/jquery.min.js"></script>
@@ -1228,6 +1228,7 @@
     <!-- Bootstrap JS (Opcional, si deseas que funcione el dropdown) -->
        <!-- Bootstrap JS (Asegúrate de incluir estos scripts) -->
 <a class="wa-flotante" href="https://wa.me/529622113136" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<script>(function(){function t(n){if(window.gtag)gtag('event',n,{page_path:location.pathname})}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp"]');if(a)t('clic_whatsapp')});document.addEventListener('submit',function(e){if(e.target.id==='cot'&&e.target.querySelector(':checked'))t('envio_cotizador');if(e.target.id==='cform')t('envio_contacto')},true)})()</script>
 </body>
 
 </html>
