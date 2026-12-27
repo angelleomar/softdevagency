@@ -1,6 +1,6 @@
 /* ---- particles.js config ---- */
 
-particlesJS("particles-js", {
+if (window.innerWidth > 991 && document.getElementById("particles-js")) particlesJS("particles-js", {
     "particles": {
         "number": {
             "value": 150,
