@@ -3642,3 +3642,44 @@ section h2{letter-spacing:-.02em}
 .hero .social a,.hero .social a i{color:#fff!important}
 #recent-posts .post-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
 #recent-posts .title{font-size:1.3rem}
+.cotizador{padding:70px 0;background:#eef4ff;color:#0b1b3a}
+.cotizador h2{color:#025add}
+.cotizador .opciones{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:24px 0}
+.cotizador label{cursor:pointer}
+.cotizador label input{position:absolute;opacity:0}
+.cotizador label span{display:block;padding:10px 18px;border:2px solid #025add;border-radius:40px;color:#025add;background:#fff}
+.cotizador input:checked+span{background:#025add;color:#fff}
+.cotizador input:focus-visible+span{outline:3px solid #ffbf00}
+#cot-nombre{max-width:340px;margin:0 auto 16px}
+#cot-aviso{color:#b00020;margin-top:10px}
+.proceso{padding:70px 0}
+.proceso h2{color:#025add}
+.proceso ol{list-style:none;padding:0;margin:30px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;counter-reset:p}
+.proceso li{counter-increment:p;padding:24px 16px;border-radius:16px;background:#eef4ff;color:#0b1b3a}
+.proceso li::before{content:counter(p);display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#025add;color:#fff;font-weight:700;margin-bottom:12px}
+.proceso h3{font-size:1.15rem}
+.proceso .btn-get-started{display:inline-block}
+#hero{overflow:hidden}
+.nos-servicios{padding:50px 0;text-align:center}
+.nos-servicios h2{color:#025add;margin-bottom:28px}
+.nos-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-bottom:30px}
+.nos-grid article{flex:1 1 260px;max-width:340px;padding:32px 24px;border-radius:18px;background:linear-gradient(160deg,#06245c,#0b3b8f);color:#fff;transition:transform .25s,box-shadow .25s}
+.nos-grid article:hover{transform:translateY(-6px);box-shadow:0 18px 36px #025add55}
+.nos-grid i{display:inline-grid;place-items:center;width:72px;height:72px;border-radius:20px;background:#fff;color:#025add;font-size:2.1rem;margin-bottom:18px}
+.nos-grid h3{color:#fff;font-size:1.2rem}
+.nos-grid p{color:#dbe7ff;margin:0}
+.nos-servicios .btn-get-started{display:inline-block}
+#mision-vision h2{color:#025add!important}
+.nos-servicios{padding-left:16px;padding-right:16px}
+.ct{padding:60px 0;background:#eef4ff;color:#0b1b3a;text-align:center}
+.ct h2{color:#025add;font-size:clamp(2rem,5vw,3rem)}
+.ct-vias{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:30px 0}
+.ct-vias a{display:flex;flex-direction:column;align-items:center;padding:24px;border-radius:18px;background:linear-gradient(160deg,#06245c,#025add);color:#fff;overflow-wrap:anywhere}
+.ct-vias i{font-size:2rem}
+.ct-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;text-align:left}
+.ct-card{background:#fff;padding:26px;border-radius:20px;box-shadow:0 16px 40px #06245c1f;display:flex;flex-direction:column;gap:12px}
+.ct-card label{display:block}
+.ct-card iframe{width:100%;flex:1;min-height:340px;border:0;border-radius:12px}
+.ct-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.ct-tabs button{border:2px solid #025add;background:#fff;color:#025add;border-radius:30px;padding:6px 16px}
+.ct-tabs button[aria-pressed=true]{background:#025add;color:#fff}
