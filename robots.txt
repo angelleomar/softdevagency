@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /assets/
-Allow: /assets/images/
+Allow: /
 
-Sitemap: https://www.softdevagency.com.mx/sitemap.xml
+Sitemap: https://softdevagency.com.mx/sitemap.xml
