@@ -437,6 +437,11 @@
 <!-- Points forts -->
 
 <!-- Téléchargez l'App -->
+<section id="proceso" class="proceso"><div class="container text-center"><h2>Notre méthode</h2><ol><li><h3>Écoute</h3><p>Nous parlons de votre entreprise et de vos besoins.</p></li><li><h3>Devis</h3><p>Vous recevez une proposition avec périmètre, prix et délais.</p></li><li><h3>Design</h3><p>Vous voyez le résultat avant le développement.</p></li><li><h3>Développement</h3><p>Nous suivons les avancées avec vous.</p></li><li><h3>Livraison</h3><p>Nous publions et vous expliquons l’utilisation.</p></li></ol><a class="btn-get-started" href="#cotizador">Commencer mon devis</a></div></section>
+<section id="cotizador" class="cotizador"><div class="container text-center">
+<h2>Composez votre devis</h2><p>Choisissez vos besoins et envoyez-les par WhatsApp.</p>
+<form id="cot"><div class="opciones"><label><input type="checkbox" value="Site web"><span>Site web</span></label><label><input type="checkbox" value="Application mobile"><span>Application mobile</span></label><label><input type="checkbox" value="Logiciel sur mesure"><span>Logiciel sur mesure</span></label><label><input type="checkbox" value="Boutique en ligne"><span>Boutique en ligne</span></label><label><input type="checkbox" value="Marketing digital"><span>Marketing digital</span></label><label><input type="checkbox" value="Cybersécurité"><span>Cybersécurité</span></label><label><input type="checkbox" value="Support technique"><span>Support technique</span></label></div><input id="cot-nombre" class="form-control" placeholder="Votre nom" aria-label="Votre nom" required><button class="btn btn-success btn-lg" type="submit">Envoyer par WhatsApp</button><p id="cot-aviso" role="alert"></p></form></div></section>
+<script>document.getElementById('cot').addEventListener('submit',function(e){e.preventDefault();var s=[].map.call(this.querySelectorAll(':checked'),function(c){return c.value}),a=document.getElementById('cot-aviso');a.textContent=s.length?'':'Choisissez au moins un service.';if(s.length)window.open('https://wa.me/529622113136?text='+encodeURIComponent('Bonjour, je suis '+document.getElementById('cot-nombre').value+'. Je souhaite un devis pour : '+s.join(', ')),'_blank')})</script>
 <section id="download-app">
     <div class="container">
         <div class="section-header" data-aos="fade-up" data-aos-delay="100">
@@ -701,7 +706,7 @@
             <!-- Bouton d'action -->
             <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="250">
                 <a href="https://wa.me/529622113136?text=J%20aimerais%20demander%20un%20devis%20pour%20le%20développement%20de%20réalité%20virtuelle" 
-                    class="btn-get-started hide-on-mobile" 
+                    class="btn-get-started" 
                     target="_blank" 
                     rel="noopener noreferrer">
                     Développez votre projet VR
@@ -1069,7 +1074,7 @@
                 <h3>Parlons de votre projet</h3>
                 <p>Nous sommes fiers de notre capacité à innover et à fournir des solutions numériques de qualité. Utilisez le formulaire ci-dessous pour discuter de vos besoins avec notre équipe, et nous vous contacterons dès que possible.</p>
                 <a href="https://wa.me/529622113136?text=Me%20gustaría%20comentar%20miproyecto:" 
-                class="btn-get-started hide-on-mobile" 
+                class="btn-get-started" 
                 target="_blank" 
                 rel="noopener noreferrer">
                 Contactez-nous
@@ -1223,7 +1228,7 @@
                             <h3>Contacts</h3>
                         </div>
                         <div class="footer-text">
-                            <p><i class="bi bi-geo-alt-fill mr-15"></i>Monterrey, Nuevo León. / Tapachula, Chiapas, México / Guadalajara, Jalisco. / Ciudad de Mexico, CDMX. / Tijuana, Baja california.</p>
+                            <p><i class="bi bi-geo-alt-fill mr-15"></i>Monterrey, Nuevo León. / Tapachula, Chiapas, México / Guadalajara, Jalisco. </p>
                             <p><i class="bi bi-telephone-inbound-fill mr-15"></i> +52 9622113136</p>
                             <p><i class="bi bi-envelope-fill mr-15"></i> softdevagency@gmail.com</p>
                             <p><i class="bi bi-envelope-fill mr-15"></i> snokert17@hotmail.com</p>
@@ -1237,12 +1242,7 @@
                             <p>Ne manquez pas nos actualités, abonnez-vous à notre bulletin.</p>
                         </div>
                         <div class="subscribe-form">
-                            <form action="#">
-                                <input type="text" placeholder="Adresse e-mail">
-                                <button aria-label="Suscribirse al boletín">
-                                    <i class="bi bi-telegram"></i>
-                                </button>                                
-                            </form>
+                            <a class="btn btn-success" href="https://wa.me/529622113136" target="_blank" rel="noopener">Recevoir les nouvelles sur WhatsApp</a>
                         </div>
                     </div>
                 </div>
@@ -1264,7 +1264,7 @@
     <i class="bi bi-arrow-up-short"></i>
   </a>
 
-    <div id="preloader"></div>
+    
 
    <!-- Fichiers JS du fournisseur -->
     <script src="/assets/javascripts/jquery.min.js"></script>
@@ -1285,6 +1285,7 @@
     <!-- Bootstrap JS (Facultatif, si vous voulez que la liste déroulante fonctionne) -->
        <!-- Bootstrap JS (Assurez-vous d'inclure ces scripts) -->
 <a class="wa-flotante" href="https://wa.me/529622113136" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<script>(function(){function t(n){if(window.gtag)gtag('event',n,{page_path:location.pathname})}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp"]');if(a)t('clic_whatsapp')});document.addEventListener('submit',function(e){if(e.target.id==='cot'&&e.target.querySelector(':checked'))t('envio_cotizador');if(e.target.id==='cform')t('envio_contacto')},true)})()</script>
 </body>
 
 </html>
