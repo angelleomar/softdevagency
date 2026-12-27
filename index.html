@@ -68,6 +68,7 @@
         gtag('js', new Date());
         gtag('config', 'G-TQSKFK2V9V');
     </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "SoftdevAgency", "url": "https://softdevagency.com.mx/", "telephone": "+529622113136", "areaServed": "MX"}</script>
 </head>
 <body>
     <header id="header" class="header d-flex align-items-center sticked stikcy-menu">
@@ -145,7 +146,7 @@
                     </div>
                     <div class="d-flex justify-content-start">
                         <a href="https://wa.me/529622113136?text=Me%20gustaría%20cotizar%20sobre:" 
-                        class="btn-get-started hide-on-mobile" 
+                        class="btn-get-started" 
                         target="_blank" 
                         rel="noopener noreferrer" 
                         aria-label="Solicitar cotización a través de WhatsApp">
@@ -250,42 +251,7 @@
     <!-- Fin de la Sección de Servicios -->
 
     <!-- Creación de Criptomonedas -->
-    <section id="crypto-development">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up" data-aos-delay="100">
-                <h2>¡Crea tu Propia Criptomoneda!</h2>
-                <p>Convierte tu idea en una criptomoneda real, segura y lista para operar en el mercado global.</p>
-            </div>
-            <div class="row align-items-center">
-                <!-- Imagen Representativa -->
-                <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <img loading="lazy" decoding="async" src="assets/images/cripto/tu-cripto-exito-softdevagency.webp" alt="Tu idea, tu cripto, tu éxito en el mundo blockchain" title="Lleva tu idea cripto al éxito" class="img-fluid" width="1080" height="1920">
-
-                </div>
-                <!-- Botón de acción -->
-                <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="250">
-                    <a href="https://wa.me/529622113136?text=Me%20gustaría%20cotizar%20sobre%20la%20creación%20de%20una%20criptomoneda" 
-                        class="btn-get-started hide-on-mobile" 
-                        target="_blank" 
-                        rel="noopener noreferrer">
-                        Crea tu Criptomoneda Ahora
-                    </a>
-                </div>
-                <!-- Descripción Detallada -->
-                <div class="col-md-12 text-center" data-aos="fade-up" data-aos-delay="300">
-                    <p>
-                        Te acompañamos en todo el proceso de desarrollo de tu criptomoneda, desde la creación del token 
-                        hasta su implementación en el mercado. Diseñamos soluciones a medida con contratos inteligentes 
-                        seguros y eficientes, adaptados a tus necesidades. Nuestro equipo de expertos en blockchain 
-                        te asesorará en cada paso para garantizar que tu criptomoneda sea funcional, escalable y 
-                        cumpla con los estándares de la industria.  
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Sección de Promociones -->
+<!-- Sección de Promociones -->
     <section id="promociones" class="section">
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up" data-aos-delay="100">
@@ -442,7 +408,12 @@
     <!-- Destacados -->
 
     <!-- Descarga la App -->
-    <section id="download-app">
+    <section id="proceso" class="proceso"><div class="container text-center"><h2>Cómo trabajamos</h2><ol><li><h3>Escuchamos</h3><p>Platicamos sobre tu negocio y lo que necesitas resolver.</p></li><li><h3>Cotizamos</h3><p>Recibes una propuesta con alcance, precio y tiempos.</p></li><li><h3>Diseñamos</h3><p>Ves cómo quedará antes de programarlo.</p></li><li><h3>Desarrollamos</h3><p>Revisamos avances contigo y ajustamos.</p></li><li><h3>Entregamos</h3><p>Publicamos tu proyecto y te explicamos cómo usarlo.</p></li></ol><a class="btn-get-started" href="#cotizador">Empezar mi cotización</a></div></section>
+<section id="cotizador" class="cotizador"><div class="container text-center">
+<h2>Arma tu cotización</h2><p>Marca lo que necesitas y envíanoslo por WhatsApp.</p>
+<form id="cot"><div class="opciones"><label><input type="checkbox" value="Página web"><span>Página web</span></label><label><input type="checkbox" value="App móvil"><span>App móvil</span></label><label><input type="checkbox" value="Software a medida"><span>Software a medida</span></label><label><input type="checkbox" value="Tienda en línea"><span>Tienda en línea</span></label><label><input type="checkbox" value="Marketing digital"><span>Marketing digital</span></label><label><input type="checkbox" value="Ciberseguridad"><span>Ciberseguridad</span></label><label><input type="checkbox" value="Soporte técnico"><span>Soporte técnico</span></label></div><input id="cot-nombre" class="form-control" placeholder="Tu nombre" aria-label="Tu nombre" required><button class="btn btn-success btn-lg" type="submit">Enviar por WhatsApp</button><p id="cot-aviso" role="alert"></p></form></div></section>
+<script>document.getElementById('cot').addEventListener('submit',function(e){e.preventDefault();var s=[].map.call(this.querySelectorAll(':checked'),function(c){return c.value}),a=document.getElementById('cot-aviso');a.textContent=s.length?'':'Marca al menos un servicio.';if(s.length)window.open('https://wa.me/529622113136?text='+encodeURIComponent('Hola, soy '+document.getElementById('cot-nombre').value+'. Quiero cotizar: '+s.join(', ')),'_blank')})</script>
+<section id="download-app">
         <div class="container">
             <div class="section-header" data-aos="fade-up" data-aos-delay="100">
                 <h2>¡Descarga nuestra App!</h2>
@@ -720,40 +691,7 @@
     <!-- Fin de la sección de testimonios -->
 
     <!-- Desarrollo de Realidad Virtual -->
-    <section id="vr-development">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up" data-aos-delay="100">
-                <h2>¡Lleva tu Negocio a la Realidad Virtual!</h2>
-                <p>Diseñamos experiencias inmersivas para empresas, educación y entretenimiento con tecnología VR y realidad aumentada.</p>
-            </div>
-            <div class="row align-items-center">
-                <!-- Imagen Representativa -->
-                <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="200">
-                    <img loading="lazy" decoding="async" src="assets/images/cripto/innovacion-realidad-virtual.webp" alt="Innovación en Realidad Virtual - Tecnología del Futuro" class="img-fluid" title="Innovación en Realidad Virtual - Tecnología del Futuro" width="1080" height="1920>
-                </div>
-                <!-- Botón de acción -->
-                <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="250">
-                    <a href="https://wa.me/529622113136?text=Me%20gustaría%20cotizar%20sobre%20desarrollo%20de%20realidad%20virtual" 
-                        class="btn-get-started hide-on-mobile" 
-                        target="_blank" 
-                        rel="noopener noreferrer">
-                        Desarrolla tu Proyecto VR
-                    </a>
-                </div>
-                <!-- Descripción con Tecnologías -->
-                <div class="col-md-12 text-center" data-aos="fade-up" data-aos-delay="300">
-                    <p>
-                        Creamos simulaciones y entornos inmersivos con tecnologías como Unity, Unreal Engine y WebXR, 
-                        compatibles con dispositivos Oculus, HTC Vive y más. Implementamos modelado 3D en Blender y Maya, 
-                        junto con programación en C#, Blueprints y JavaScript para experiencias interactivas. 
-                        Lleva tus ideas al siguiente nivel con VR.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Iniciar sección del contador -->
+<!-- Iniciar sección del contador -->
     <div id="stats-counter" class="call-to-action stats-counter section">
         <div class="container" data-aos="fade-up">
             <div class="row gy-4 align-items-center">
@@ -1076,6 +1014,74 @@
     <!-- Fin de la sección de preguntas frecuentes -->
 
     <!-- Sección de llamado a la acción -->
+        <section id="crypto-development">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up" data-aos-delay="100">
+                <h2>¡Crea tu Propia Criptomoneda!</h2>
+                <p>Convierte tu idea en una criptomoneda real, segura y lista para operar en el mercado global.</p>
+            </div>
+            <div class="row align-items-center">
+                <!-- Imagen Representativa -->
+                <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <img loading="lazy" decoding="async" src="assets/images/cripto/tu-cripto-exito-softdevagency.webp" alt="Tu idea, tu cripto, tu éxito en el mundo blockchain" title="Lleva tu idea cripto al éxito" class="img-fluid" width="1080" height="1920">
+
+                </div>
+                <!-- Botón de acción -->
+                <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="250">
+                    <a href="https://wa.me/529622113136?text=Me%20gustaría%20cotizar%20sobre%20la%20creación%20de%20una%20criptomoneda" 
+                        class="btn-get-started" 
+                        target="_blank" 
+                        rel="noopener noreferrer">
+                        Crea tu Criptomoneda Ahora
+                    </a>
+                </div>
+                <!-- Descripción Detallada -->
+                <div class="col-md-12 text-center" data-aos="fade-up" data-aos-delay="300">
+                    <p>
+                        Te acompañamos en todo el proceso de desarrollo de tu criptomoneda, desde la creación del token 
+                        hasta su implementación en el mercado. Diseñamos soluciones a medida con contratos inteligentes 
+                        seguros y eficientes, adaptados a tus necesidades. Nuestro equipo de expertos en blockchain 
+                        te asesorará en cada paso para garantizar que tu criptomoneda sea funcional, escalable y 
+                        cumpla con los estándares de la industria.  
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section id="vr-development">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up" data-aos-delay="100">
+                <h2>¡Lleva tu Negocio a la Realidad Virtual!</h2>
+                <p>Diseñamos experiencias inmersivas para empresas, educación y entretenimiento con tecnología VR y realidad aumentada.</p>
+            </div>
+            <div class="row align-items-center">
+                <!-- Imagen Representativa -->
+                <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <img loading="lazy" decoding="async" src="assets/images/cripto/innovacion-realidad-virtual.webp" alt="Innovación en Realidad Virtual - Tecnología del Futuro" class="img-fluid" title="Innovación en Realidad Virtual - Tecnología del Futuro" width="1080" height="1920>
+                </div>
+                <!-- Botón de acción -->
+                <div class="col-md-12 text-center mb-4" data-aos="fade-up" data-aos-delay="250">
+                    <a href="https://wa.me/529622113136?text=Me%20gustaría%20cotizar%20sobre%20desarrollo%20de%20realidad%20virtual" 
+                        class="btn-get-started" 
+                        target="_blank" 
+                        rel="noopener noreferrer">
+                        Desarrolla tu Proyecto VR
+                    </a>
+                </div>
+                <!-- Descripción con Tecnologías -->
+                <div class="col-md-12 text-center" data-aos="fade-up" data-aos-delay="300">
+                    <p>
+                        Creamos simulaciones y entornos inmersivos con tecnologías como Unity, Unreal Engine y WebXR, 
+                        compatibles con dispositivos Oculus, HTC Vive y más. Implementamos modelado 3D en Blender y Maya, 
+                        junto con programación en C#, Blueprints y JavaScript para experiencias interactivas. 
+                        Lleva tus ideas al siguiente nivel con VR.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="call-to-action" class="call-to-action">
         <div class="container text-center aos-init aos-animate" data-aos="zoom-out">
             <div class="row gy-4">
@@ -1083,7 +1089,7 @@
                     <h3>Hablemos de tu Proyecto</h3>
                     <p>Nos enorgullece nuestra capacidad para innovar y entregar soluciones digitales de calidad. Usa el formulario a continuación para discutir tus necesidades con nuestro equipo, y nos pondremos en contacto contigo lo antes posible.</p>
                     <a href="https://wa.me/529622113136?text=Me%20gustaría%20comentar%20miproyecto:" 
-                        class="btn-get-started hide-on-mobile" 
+                        class="btn-get-started" 
                         target="_blank" 
                         rel="noopener noreferrer">
                         Contáctanos
@@ -1197,7 +1203,7 @@
                                 <h3>Contactos</h3>
                             </div>
                             <div class="footer-text">
-                                <p><i class="bi bi-geo-alt-fill mr-15"></i> Monterrey, Nuevo León. / Tapachula, Chiapas, México / Guadalajara, Jalisco. / Ciudad de Mexico, CDMX. / Tijuana, Baja california.</p>
+                                <p><i class="bi bi-geo-alt-fill mr-15"></i> Monterrey, Nuevo León. / Tapachula, Chiapas, México / Guadalajara, Jalisco. </p>
                                 <p><i class="bi bi-telephone-inbound-fill mr-15"></i> +52 9622113136</p>
                                 <p><i class="bi bi-envelope-fill mr-15"></i> softdevagency@gmail.com</p>
                                 <p><i class="bi bi-envelope-fill mr-15"></i> snokert17@hotmail.com</p>
@@ -1211,12 +1217,7 @@
                                 <p>No te pierdas nuestras novedades, suscríbete a nuestro boletín.</p>
                             </div>
                             <div class="subscribe-form">
-                                <form action="#">
-                                    <input type="text" placeholder="Dirección de correo electrónico">
-                                    <button aria-label="Suscribirse al boletín">
-                                        <i class="bi bi-telegram"></i>
-                                    </button>
-                                </form>
+                                <a class="btn btn-success" href="https://wa.me/529622113136" target="_blank" rel="noopener">Recibir novedades por WhatsApp</a>
                             </div>
                         </div>
                     </div>
@@ -1237,7 +1238,7 @@
         <i class="bi bi-arrow-up-short"></i>
     </a>
 
-    <div id="preloader"></div>
+    
 
     <!-- Archivos JS del proveedor -->
     <script src="assets/javascripts/jquery.min.js"></script>
@@ -1258,5 +1259,6 @@
     <!-- Bootstrap JS (Opcional, si deseas que funcione el dropdown) -->
     <!-- Bootstrap JS (Asegúrate de incluir estos scripts) -->
 <a class="wa-flotante" href="https://wa.me/529622113136" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<script>(function(){function t(n){if(window.gtag)gtag('event',n,{page_path:location.pathname})}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp"]');if(a)t('clic_whatsapp')});document.addEventListener('submit',function(e){if(e.target.id==='cot'&&e.target.querySelector(':checked'))t('envio_cotizador');if(e.target.id==='cform')t('envio_contacto')},true)})()</script>
 </body>
 </html>
