@@ -1,59 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd"
-      xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-<!-- Página principal -->
-<url>
-  <loc>https://softdevagency.com.mx/</loc>
-  <lastmod>2025-01-22T06:37:12+00:00</lastmod>
-  <priority>1.00</priority>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://softdevagency.com.mx/mx/" />
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://softdevagency.com.mx/us/" />
-  <xhtml:link rel="alternate" hreflang="fr" href="https://softdevagency.com.mx/fr/" />
-</url>
-
-<!-- Página Nosotros -->
-<url>
-  <loc>https://softdevagency.com.mx/mx/nosotros</loc>
-  <lastmod>2025-01-22T06:37:12+00:00</lastmod>
-  <priority>0.80</priority>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://softdevagency.com.mx/mx/nosotros" />
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://softdevagency.com.mx/us/about" />
-  <xhtml:link rel="alternate" hreflang="fr" href="https://softdevagency.com.mx/fr/nous" />
-</url>
-
-<!-- Página Servicios -->
-<url>
-  <loc>https://softdevagency.com.mx/mx/servicios</loc>
-  <lastmod>2025-01-22T06:37:12+00:00</lastmod>
-  <priority>0.80</priority>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://softdevagency.com.mx/mx/servicios" />
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://softdevagency.com.mx/us/services" />
-  <xhtml:link rel="alternate" hreflang="fr" href="https://softdevagency.com.mx/fr/services" />
-</url>
-
-<!-- Página Políticas de Privacidad -->
-<url>
-  <loc>https://softdevagency.com.mx/mx/politicas_privacidad</loc>
-  <lastmod>2025-01-22T06:37:12+00:00</lastmod>
-  <priority>0.50</priority>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://softdevagency.com.mx/mx/politicas_privacidad" />
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://softdevagency.com.mx/us/privacy-policy" />
-  <xhtml:link rel="alternate" hreflang="fr" href="https://softdevagency.com.mx/fr/politique-de-confidentialite" />
-</url>
-
-<!-- Página Preguntas Frecuentes -->
-<url>
-  <loc>https://softdevagency.com.mx/mx/preguntas</loc>
-  <lastmod>2025-01-22T06:37:12+00:00</lastmod>
-  <priority>0.60</priority>
-  <xhtml:link rel="alternate" hreflang="es-MX" href="https://softdevagency.com.mx/mx/preguntas" />
-  <xhtml:link rel="alternate" hreflang="en-US" href="https://softdevagency.com.mx/us/faq" />
-  <xhtml:link rel="alternate" hreflang="fr" href="https://softdevagency.com.mx/fr/faq" />
-</url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://softdevagency.com.mx/fr/calendrier</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/fr/contacter</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/fr/desquestions</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/fr/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/fr/lesservices</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/fr/nous</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/fr/politique_de_confidentialite</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/fr/portefeuille</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/fr/%C3%A9quipe</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/mx/calendario</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/mx/contacto</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/mx/equipo</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/mx/nosotros</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/mx/politicas_privacidad</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/mx/portafolio</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/mx/preguntas</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/mx/servicios</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/us/about</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/us/calendar</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/us/contact</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/us/faqs</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/us/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/us/portfolio</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/us/privacy_policies</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/us/services</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://softdevagency.com.mx/us/team</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
